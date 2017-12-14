@@ -1,4 +1,4 @@
-![isometric box](![](automata/images/isometric-illustration.jpg))
+![isometric box](![](/raw/master/images/isometric-illustration.jpg))
 
 
 Welcome to the automata wiki!
