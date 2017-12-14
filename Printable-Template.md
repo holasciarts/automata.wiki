@@ -1,0 +1,1 @@
+![](/raw/master/images/4-sides-flat.jpg)
