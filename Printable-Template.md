@@ -1,1 +1,1 @@
-![](/images/4-sides-flat.jpg)
+![4 sides](images/4-sides-flat.jpg)
