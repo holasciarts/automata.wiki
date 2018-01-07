@@ -7,3 +7,5 @@ The base box has 4 sides. We kept the same width on all the sides to facilitate 
 * [Big](https://github.com/holasciarts/automata/blob/master/files/modularAutomata-printable-big.pdf) - 2.5" x 2.5" x 4"
 
 After printing, glue it to your base material, which can be cardboard or foam-core, and cut on the bold lines.
+
+![4 sides](automata/images/box-assembly-1.jpg)
