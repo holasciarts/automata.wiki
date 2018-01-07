@@ -20,21 +20,21 @@ Then use the solid lines as your cutting guides.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-3.jpg)
 
 
-
-![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-4.jpg)
 Every base box uses four sides.
+![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-4.jpg)
 
-![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-5.jpg)
 Apply glue to the inside edge of one long side.
+![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-5.jpg)
 
-![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-6.jpg)
 Glue a short side under it.
+![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-6.jpg)
 
-![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-7.jpg)
 Glue the other long side making sure the edges don't meet, that way the holes remain aligned.
+![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-7.jpg)
 
-![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-8.jpg)
 The finished base box.
+![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-8.jpg)
+
 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-9.jpg)
 
