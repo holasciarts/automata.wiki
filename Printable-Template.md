@@ -10,16 +10,15 @@ After printing, you can glue it to your base material, which can be cardboard or
 
 What follows is the sequence of steps to assemble a simple machine starting with gathering your tools. 
 
-![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-1.jpg)
 Ruler, glue, cutter, paper, and foam-core:
+![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-1.jpg)
 
-
-![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-2.jpg)
 Start by gluing the template to your base material.
+![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-2.jpg)
 
-
-![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-3.jpg)
 Then use the solid lines as your cutting guides. 
+![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-3.jpg)
+
 
 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-4.jpg)
