@@ -8,26 +8,34 @@ The base box has 4 sides. We kept the same width on all the sides to facilitate 
 
 After printing, you can glue it to your base material, which can be cardboard or foam-core, and cut on the bold lines.
 
-Here is the sequence of steps to assemble a simple machine starting with gathering your tools. Ruler, glue, cutter, paper, and foam-core:
+What follows is the sequence of steps to assemble a simple machine starting with gathering your tools. 
+
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-1.jpg)
+Ruler, glue, cutter, paper, and foam-core:
 
-Start by gluing the template to your base material.
+
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-2.jpg)
+Start by gluing the template to your base material.
 
-Then use the solid lines as your cutting guides. 
+
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-3.jpg)
+Then use the solid lines as your cutting guides. 
 
-Every base box uses four sides.
+
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-4.jpg)
-
+Every base box uses four sides.
 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-5.jpg)
+Apply glue to the inside edge of one long side.
 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-6.jpg)
+Glue a short side under it.
 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-7.jpg)
+Glue the other long side making sure the edges don't meet, that way the holes remain aligned.
 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-8.jpg)
+The finished base box.
 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-9.jpg)
 
