@@ -23,6 +23,7 @@ Then use the solid lines as your cutting guides.
 
 
 Every base box uses four sides.
+
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-4.jpg)
 
 
