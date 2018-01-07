@@ -35,9 +35,10 @@ Glue the other long side making sure the edges don't meet, that way the holes re
 The finished base box.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-8.jpg)
 
-
+Use a sharp pencil to open a center hole on one of the small sides.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-9.jpg)
 
+Punch all the way through
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-10.jpg)
 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-11.jpg)
