@@ -25,14 +25,18 @@ Then use the solid lines as your cutting guides.
 Every base box uses four sides.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-4.jpg)
 
+
 Apply glue to the inside edge of one long side.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-5.jpg)
+
 
 Glue a short side under it.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-6.jpg)
 
+
 Glue the other long side making sure the edges don't meet, that way the holes remain aligned.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-7.jpg)
+
 
 The finished base box.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-8.jpg)
@@ -45,19 +49,24 @@ Use a sharp pencil to open a center hole on one of the small sides.
 Punch all the way through
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-10.jpg)
 
+
 Cut a small piece from a drinking straw. About the thickness of your material.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-12.jpg)
+
 
 Insert the pice of straw in the hole, this will be the bearing. It makes the motion of the axle smoother.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-13.jpg)
 
 
+
 Secure it in place with some hot glue.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-14.jpg)
+
 
 With the axle in place. In this case it's made out of a bamboo skewer. 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-16.jpg)
 
 
+Repeat the procedure for adding a longer piece of straw on top of the box:
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-17.jpg)
 
