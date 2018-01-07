@@ -8,4 +8,4 @@ The base box has 4 sides. We kept the same width on all the sides to facilitate 
 
 After printing, glue it to your base material, which can be cardboard or foam-core, and cut on the bold lines.
 
-![4 sides](automata/images/box-assembly-1.jpg)
+![4 sides](https://github.com/holasciarts/automata/blob/master/images/box-assembly-10.jpg)
