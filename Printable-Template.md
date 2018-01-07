@@ -10,13 +10,15 @@ After printing, you can glue it to your base material, which can be cardboard or
 
 What follows is the sequence of steps to assemble a simple machine starting with gathering your tools. 
 
-Ruler, glue, cutter, paper, and foam-core:
+Ruler, glue, cutter, paper, and foam-core.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-1.jpg)
+
 
 Start by gluing the template to your base material.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-2.jpg)
 
-Then use the solid lines as your cutting guides. 
+
+Then use the solid lines as your cutting guides.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-3.jpg)
 
 
@@ -35,23 +37,27 @@ Glue the other long side making sure the edges don't meet, that way the holes re
 The finished base box.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-8.jpg)
 
+
 Use a sharp pencil to open a center hole on one of the small sides.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-9.jpg)
+
 
 Punch all the way through
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-10.jpg)
 
-![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-11.jpg)
-
+Cut a small piece from a drinking straw. About the thickness of your material.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-12.jpg)
 
+Insert the pice of straw in the hole, this will be the bearing. It makes the motion of the axle smoother.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-13.jpg)
 
+
+Secure it in place with some hot glue.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-14.jpg)
 
-![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-15.jpg)
-
+With the axle in place. In this case it's made out of a bamboo skewer. 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-16.jpg)
+
 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-17.jpg)
 
