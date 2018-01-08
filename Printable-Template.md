@@ -113,5 +113,5 @@ Finish by securing the cam to the axle with some hot glue, otherwise the cam wil
 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-25.jpg)
 
-
+![gif](https://github.com/holasciarts/automata/blob/master/images/example-reciprocating-cam.gif)
 
