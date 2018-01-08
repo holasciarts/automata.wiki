@@ -65,7 +65,7 @@ Cut a small piece from a drinking straw. About the thickness of your material.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-12.jpg)
 
 
-Insert the pice of straw in the hole, this will be the bearing. It makes the motion of the axle smoother.
+Insert the piece of straw in the hole, this will be the bearing. It makes the motion of the axle smoother.
 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-13.jpg)
 
@@ -76,7 +76,7 @@ Secure it in place with some hot glue.
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-14.jpg)
 
 
-With the axle in place. In this case it's made out of a bamboo skewer.
+With the axle in place. In this case, it's made out of a bamboo skewer.
  
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-16.jpg)
 
@@ -101,7 +101,7 @@ And add some hot glue to hold the dowel in place, make sure it's perpendicular a
 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-21.jpg)
 
-The order of assembly matters with some of these builds, in this case insert the cam follower first.
+The order of assembly matters with some of these builds, in this case, insert the cam follower first.
 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-23.jpg)
 
@@ -109,9 +109,14 @@ And then insert the axle and slide the cam (or cams) in.
 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-24.jpg)
 
-Finish by securing the cam to the axle with some hot glue, otherwise the cam will tend to drift when the axle is rotated.
+Finish by securing the cam to the axle with some hot glue, otherwise, the cam will tend to drift when the axle is rotated.
 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-25.jpg)
 
+This build makes a simple reciprocating motion with a single cam. It could be improved by adding a better handle and stoppers to restrict the lateral drift of the axle, but this is just a starting point a way to introduce you to some basic techniques.
+
 ![gif](https://github.com/holasciarts/automata/blob/master/images/example-reciprocating-cam.gif)
+
+See the examples page for some ideas you can recreate using this base. 
+
 
