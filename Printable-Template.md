@@ -85,3 +85,19 @@ Repeat the procedure for adding a longer piece of straw on top of the box.
 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-17.jpg)
 
+![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-18.jpg)
+
+![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-19.jpg)
+
+![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-20.jpg)
+
+![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-21.jpg)
+
+![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-22.jpg)
+
+![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-23.jpg)
+
+![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-24.jpg)
+
+![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-25.jpg)
+
