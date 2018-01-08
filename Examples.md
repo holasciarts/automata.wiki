@@ -1,3 +1,7 @@
+Here is a collection of automata built using the template. Most of them use paper for decoration, and sometimes as a functional element. Some axles and cranks are made out of wire (including pipe cleaners) and some out of skewers or wooden dowels. 
+
+If you have any more examples we would love to display them here,  send us a message on [Twitter](https://twitter.com/holasciarts), [Instagram](https://www.instagram.com/holasciarts/) or via email ftobon@heartofla.org. Thank you!
+
 
 ![automata example](https://github.com/holasciarts/automata/blob/master/images/examples/automata-example5.jpg)
 ![automata example](https://github.com/holasciarts/automata/blob/master/images/examples/automata-example6.jpg)
