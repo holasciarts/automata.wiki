@@ -2,4 +2,4 @@
 
 The goal of our template is to provide a base that can be oriented in different ways, and that simplifies the task of aligning components. That way it can be used as a modular system that allows you to build singular mechanisms or connect them in creative ways. 
 
-The easiest way to start building is to use the printable template. 
+The easiest way to start building is to use the [Printable Template]. 
