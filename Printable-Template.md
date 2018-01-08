@@ -85,19 +85,33 @@ Repeat the procedure for adding a longer piece of straw on top of the box.
 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-17.jpg)
 
+Cut a [cam](https://en.wikipedia.org/wiki/Cam) (in this case a circle) and a square for the cam follower.
+
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-18.jpg)
+
+Punch a surface hole on the cam follower.
 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-19.jpg)
 
+Insert a dowel.
+
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-20.jpg)
+
+And add some hot glue to hold the dowel in place, make sure it's perpendicular as it cures.
 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-21.jpg)
 
-![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-22.jpg)
+The order of assembly matters with some of these builds, in this case insert the cam follower first.
 
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-23.jpg)
 
+And then insert the axle and slide the cam (or cams) in.
+
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-24.jpg)
 
+Finish by securing the cam to the axle with some hot glue, otherwise the cam will tend to drift when the axle is rotated.
+
 ![assembly](https://github.com/holasciarts/automata/blob/master/images/box-assembly-25.jpg)
+
+
 
